@@ -17,7 +17,7 @@ a {
 article {
     max-width: 80ch;
     margin: 0 auto;
-    padding-bottom: 50vh;  /* room to scroll the last line up to the middle of the window */
+    padding-bottom: 25vh;  /* room to scroll the last line up a quarter of the window */
 }
 h1 {
     font-size: 28pt;
@@ -182,7 +182,7 @@ sup.ref a {
 #refs {
     font-size: 11.5pt;
     line-height: 1.4;
-    margin: 3em 0 0;
+    margin: 1.5em 0 0;
     padding-left: 1.5em;
 }
 #refs li {
