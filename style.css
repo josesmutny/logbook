@@ -79,6 +79,10 @@ img {
 .list li.expedition a {
     font-style: italic;
 }
+.list .place {  /* the place after the title, dimmed */
+    font-size: 14pt;
+    color: rgba(50, 43, 30, 0.6);
+}
 /* an image block: <figure><div class="images"> img… </div><figcaption>label</figcaption></figure>,
    two lines of text above and below. The images may be wider than the text: up to 95 % of the window. */
 figure {
